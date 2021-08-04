@@ -16,9 +16,19 @@ Here each thread is passed a part of the loop and the method `mapping_kernel(sta
 
 Let's dig into the `mapping_kernel(...)` method:
 
-The algorithm iterates overt the original Hilbert space between [start, stop) and calls on each basis state `find_translation_representative(std::vector<bool>& base_vector)` method, which returns the index `min` of the representative state from a translation group (for instance instead of keeping ![f3] the algorithm chooses the state ![f4] for the reduced basis; i.e. the lowest index from translation). If the current base_vector is the representative state of the translation group and we want to add the remaining symmetries we use the method 
-`find_SEC_representative(std::vector<bool>& base_vector, u64 min)`:
- here we act on the given base_vector with the R, X and RX symmetry, call the method `find_translation_representative(std::vector<bool>& base_vector)` on each of the produced states and return the 3 minimal indices `{minR, minX, minRX}` to the `mapping_kernel(...)` method. Lastly, the minimal value of the indices `{min, minR, minX, minRX}` is written in the mapping if the current loop iterator is equal to this index (if this index is lower than the loop iterator then this SRS had to be already written in the basis, as we iterate monotonically over the original basis.
+The algorithm iterates overt the original Hilbert space between [start, stop) and calls on each basis state 
+
+`find_translation_representative(std::vector<bool>& base_vector)`
+
+method, which returns the index `min` of the representative state from a translation group (for instance instead of keeping ![f3] the algorithm chooses the state ![f4] for the reduced basis; i.e. the lowest index from translation). If the current base_vector is the representative state of the translation group and we want to add the remaining symmetries we use the method 
+
+`find_SEC_representative(std::vector<bool>& base_vector)`:
+
+here we act on the given base_vector with the R, X and RX symmetry, call again the method
+
+`find_translation_representative(std::vector<bool>& base_vector)`
+
+but on each of the produced states and return the 3 minimal indices `{minR, minX, minRX}` to the `mapping_kernel(...)` method. Lastly, the minimal value of the indices `{min, minR, minX, minRX}` is written in the mapping if the current loop iterator is equal to this index (if this index is lower than the loop iterator then this SRS had to be already written in the basis, as we iterate monotonically over the original basis.
 
 At the and of the `generate_mapping()` method all the `map_threaded[t]` from the threads are merged into one 'mapping', which is then used in the program. Additionally some exception are considered to avoid an empty mapping, etc.
 
