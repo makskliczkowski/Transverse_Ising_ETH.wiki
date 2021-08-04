@@ -23,8 +23,8 @@ and writes in the reduced basis the representative state (typically the one with
 are considered and the overall lowest index is kept in the reduced basis (the super representative state).
 
 
-### [Basis creation ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
-### [![f103] Introduction to symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Introduction)
+### [Basis creation ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
+### [![f103] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Introduction)
 ### [![f103] Hilbert space with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hilbert-space-with-Symmetries)
 ### [![f103] Hamiltonian with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
 
