@@ -25,7 +25,7 @@ are considered and the overall lowest index is kept in the reduced basis (the su
 
 ### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
 ### [Basis creation : previous <](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build) [> next : Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki)
-### [down : Introduction to symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries_Introduction)
+### [down : Introduction to symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Introduction)
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J_\ell\sigma^z_\ell\sigma^z_{\ell%2B1}%2Bg\sigma^x_\ell%2Bh\sigma^z_\ell\right)
