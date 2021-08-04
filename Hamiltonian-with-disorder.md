@@ -8,6 +8,7 @@ Then the method `setHamiltonianElem(k, value, base_vector)` is called, where the
 
 `H(idx, k) += value`
 
+Now the model is ready to be diagonalized!
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=h{\rightarrow}h%2B{\delta}h_\ell
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^x_j
