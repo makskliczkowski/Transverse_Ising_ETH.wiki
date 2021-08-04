@@ -38,6 +38,10 @@ General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` i
 
 `std::mutex my_mute_button` mutex defined to control data races in multithreaded environment
 
-### [home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
-### [up: Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
-### [> next: Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [![f104] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+
+[f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
+[f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
+[f103]: http://chart.apis.google.com/chart?cht=tx&chl=\Longrightarrow
+[f104]: http://chart.apis.google.com/chart?cht=tx&chl=\uparrow
