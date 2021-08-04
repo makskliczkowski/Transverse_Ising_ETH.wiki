@@ -1,7 +1,7 @@
 
 *[Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
 
-[Introduction: List of general variable and methods](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+**[List of general variable and methods](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
 
 *[Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
