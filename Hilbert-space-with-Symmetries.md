@@ -1,3 +1,5 @@
+##Mapping to reduced basis
+
 Here we present the algorithm to produce the reduced basis!
 
 The constructor of the Ising model with symmetries calles the method `generate_mapping()`, which organizes the iteration over the whole Hilbert space (basically a loop from ![f1] to ![f2]) onto threads as. It defines
@@ -30,6 +32,11 @@ here we act on the given `base_vector` with the R, X and RX symmetry, call again
 
 At the and of the `generate_mapping()` method all the `map_threaded[t]` from the threads are merged into one 'mapping', which is then used in the program. Additionally some exception are considered to avoid an empty mapping, etc.
 
+##Periodicity of basis states
+
+Before we can start anything with the model we need to find the normalization of the momentum states, which are simply the periodicity of the SRS. The method `check_periodicity()` fills the `periodicity` vector with the appropriate values. The algorithm iterates over the reduced Hilbert space and checks the number of different translation of each `base_vector`, denoted as `period`. Then using `find_SEC_representative(base_vector)` we find again the minimal indices and find the number different values among `{min, minR, minX, minRX}`, which is the multiplicity of the SEC (the variable `multiplicity_in_SEC`). Lastly, the normalization is stored in the `periodicity` vector as:
+
+`this->periodicity[k] = period_EC * multiplicity_in_SEC;`
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=i=0
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=i=2^L-1
