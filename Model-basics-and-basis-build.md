@@ -17,7 +17,7 @@ and
 are used. The former one takes the index `idx` in the Hilbert space and writes in the vector `vec` its binary representation on L bits (the number L is globally defined for the class instance). The latter is then simply taking a binary vector `vec` and returns its decimal form.
 
 
-### [home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
+### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
 ### [Introduction : previous <](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction) [> next : Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\left|\uparrow\right\rangle
