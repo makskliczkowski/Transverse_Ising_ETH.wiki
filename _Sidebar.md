@@ -18,6 +18,6 @@
 ***
 
 [Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
-> [Introduction]
+> [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disorder-Introduction)
 
 > [The Hamiltonian]
