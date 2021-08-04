@@ -11,7 +11,7 @@ Then the method `setHamiltonianElem(k, value, base_vector)` is called, where the
 Now the model is ready to be diagonalized!
 
 
-### [![f104] Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries)
+### [![f104] Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
 ### [Introduction ![f101]](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disorder-Introduction) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki)
 
 [f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
