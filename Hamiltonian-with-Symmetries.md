@@ -1,6 +1,6 @@
 On the one hand creating the mapping is not problematic, however operating within the reduced Hilbert space may be quite tricky as we need to define momentum states (or semi-momentum states with parity symmetry and different k sector). For the purpose of this Wiki we merely describe the algorithm to produce the Hamiltonian matrix elements.
 
-To get the matrix elements of hamiltonian we need to "act" with the matrix H on each of the basis states in the reduced basis. For the diagonal terms (the terms with ![f1]) it is pretty straightforward as the basis states are not changed. Then we simply add 
+To get the matrix elements of hamiltonian we need to "act" with the matrix H on each of the basis states in the reduced basis. Therefore we simply iterate over the reduced Hilbert space: k from 0 to N (reduced Hilbert space size); in each iteration we construct the `base_vector` as the k-th element of the reduced basis in binary form. For the diagonal terms (the terms with ![f1]) it is pretty straightforward as the basis states are not changed. Then we simply add (remember the sum over sites, which is a simple loop over the base vectors)
 
 ![f2]
 
@@ -8,8 +8,20 @@ and
 
 ![f3] 
 
+to the diagonal of the Hamiltonian `H(k,k)`; or in the form of the code:
+
+`H(k, k) += J[j] * (base_vector[j] - 0.5) * (base_vector[nearestneighbor[j]] - 0.5) + h * (base_vector[j] - 0.5);`
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^z_j
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=h\left(b_j-\frac{1}{2}\right)
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=J_j\left(b_j-\frac{1}{2}\right)\left(b_{j%2b1}-\frac{1}{2}\right)
+The off-diagonals are tricky as the momentum states are quite non-trivial to build. By acting with ![f4] the spin is flipped on site ![f5] (the bit is negated) and a new state is formed, whose index we need to find. Thus, we call the method
+
+`setHamiltonianElem(u64& k, double value, std::vector<bool>&& temp)`
+
+where `temp` is the new state and `value` is the value of the matrix element (here it is g in the hamiltonian). The algorithm is this methods searches the SRS related to this new state similarly as it was done in the `mapping_kernel(..)` method
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^z_\ell
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=h\left(b_\ell-\frac{1}{2}\right)
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=J_\ell\left(b_\ell-\frac{1}{2}\right)\left(b_{\ell%2b1}-\frac{1}{2}\right)
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^x_\ell
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=\ell
