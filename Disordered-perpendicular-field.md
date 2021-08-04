@@ -3,13 +3,12 @@ In order to be sure to check whether the system has the ETH properties it is cru
 
 _dh = U(0,1)*disorder_strength_.
 
-The disorded should ultimately be small enough not to perturbate the system strongly.  
-
-
-The Hamiltonian of the system is then:
+The disorder should ultimately be small enough not to perturbate the system strongly and cause the system to localize (many-body localization). The Hamiltonian of the system with disorder is then:
 
 ![f1]
 
+
+One can easily check, that such a Hamiltonian does not conserve any symmetry, especially point symmetries. Such computations require tremendous amounts of RAM usage, but up to L=18 sites can be studied on clusters.
 
 
 ### [Model with symmetries ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki)
