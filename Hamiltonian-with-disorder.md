@@ -10,5 +10,16 @@ Then the method `setHamiltonianElem(k, value, base_vector)` is called, where the
 
 Now the model is ready to be diagonalized!
 
+
+### [![f104] Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries)
+### [Introduction ![f101]](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disorder-Introduction) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki)
+
+[f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
+[f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
+[f103]: http://chart.apis.google.com/chart?cht=tx&chl=\Longrightarrow
+[f104]: http://chart.apis.google.com/chart?cht=tx&chl=\uparrow
+
+
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=h{\rightarrow}h%2B{\delta}h_\ell
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^x_j
