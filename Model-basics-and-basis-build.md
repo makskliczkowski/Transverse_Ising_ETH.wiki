@@ -1,1 +1,1 @@
-HERE SHORTLY WRITE THE BIT-WISE REPRESENTATION OF STATES ETC.
+To write any Hamiltonian on the computer we need to find a representation of basis states. For any spin model it is very easy as we have only two options on each site: an up spin ![f1] and down spin ![f2].
