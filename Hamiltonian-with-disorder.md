@@ -1,14 +1,13 @@
 Building the Hamiltonian with disorder is very similar to the case with symmetries presented [here](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries), especially for the diagonal elements. The only change for diagonal elements is the substitution of ![f1] (uniform magnetic field is substituted with random disorder, fluctuating around h).
 
-Contrarily the off-diagonal elements are very easy to implement. As there are no symmetry sectors, no mapping is needed and the original Hilbert space used. Thus after applying the ![f2] operator on the `base_vector`, or in other words flipping the bit at site j:
+Contrarily the off-diagonal elements are very easy to implement. As there are no symmetry sectors, no mapping is needed and the original Hilbert space used. Thus after applying the ![f2] operator on the  k-th `base_vector` (found using `int_to_binary(k, base_vector);`), or in other words flipping the bit at site j:
 
 `!base_vector[j]` <- the bit on site j is flipped
 
-Then the method `setHamiltonianElem(base_vector)` is called, where the index `idx` of the changed `base_vector` is simply found using `idx=binary_to_int(base_vector)` on the new state and the matrix element is written as:
+Then the method `setHamiltonianElem(k, value, base_vector)` is called, where the index `idx` of the changed `base_vector` is simply found using `idx=binary_to_int(base_vector)` on the new state and the matrix element is written as:
 
 `H(idx, k) += value`
 
 
-
-
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=h{\rightarrow}h%2B{\delta}h_\ell
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^x_j
