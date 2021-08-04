@@ -1,1 +1,1 @@
-ddd
+Building the Hamiltonian with disorder is very similar to the case with symmetries presented [here](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries), especially for the diagonal elements. The only change for diagonal elements is the substitution of 
