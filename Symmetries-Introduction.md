@@ -1,13 +1,14 @@
 Let us review the basic of the class `IsingModel_sym`:
 
 In the `main.cpp` file an instance is created using uniqe pointers:
+
 `std::unique_ptr<IsingModel> Model(new IsingModel_sym(L, J, g, h));`
 
 In the constructor the values of the variables are assigned, then we call:
 
 `generate_mapping()`
 
-to create the mapping to the reduced basis. The dimension of the Hilbert space `N` is then the size of the `mapping` vector.
+to create the mapping to the reduced basis (described here: ). The dimension of the Hilbert space `N` is then the size of the `mapping` vector.
 In the next step we call the 
 
 `check_periodicity()`
@@ -22,4 +23,4 @@ Lastly we generate the hamiltonian matrix
 
 `hamiltionian()`
 
-described here: 
+described here: [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
