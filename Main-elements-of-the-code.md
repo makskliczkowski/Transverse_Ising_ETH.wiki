@@ -40,4 +40,4 @@ General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` i
 
 ### [home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
 ### [up: Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
-### [> next](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [> next: Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
