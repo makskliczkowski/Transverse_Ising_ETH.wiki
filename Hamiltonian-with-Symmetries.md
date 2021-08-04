@@ -1,0 +1,3 @@
+On the one hand creating the mapping is not problematic, however operating within the reduced Hilbert space may be quite tricky as we need to define momentum states (or semi-momentum states with parity symmetry and different k sector). For the purpose of this Wiki we merely describe the algorithm to produce the Hamiltonian matrix elements.
+
+To get the matrix elements of hamiltonian we need to "act" with the matrix H on each of the basis states in the reduced basis. For the diagonal terms (the terms with ![f1]) it is pretty straightforward as the basis states are not changed. Then we simply add  
