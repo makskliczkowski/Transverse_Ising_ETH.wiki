@@ -1,4 +1,3 @@
-
 # Using the model
 
 The program is layed out as follows: a general virtual class _IsingModel_ containing the most generic methods has two derived classes, one with disorder, the other with symmetries denoted respectively as _IsingModel_sym_ and _IsingModel_disorder_. In _main.cpp_ tests are performed where you can simply change the name of the class (in the unique pointer) to get the same outcome but for the other model.
