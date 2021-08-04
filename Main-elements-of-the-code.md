@@ -37,3 +37,7 @@ General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` i
 `std::vector<int> nearest_neighbors` vector of nearest neighbors (at the index j is the neighbor of the j-th site)
 
 `std::mutex my_mute_button` mutex defined to control data races in multithreaded environment
+
+### [home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
+### [up: Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+### [> next](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
