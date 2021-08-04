@@ -4,9 +4,9 @@ Contrarily the off-diagonal elements are very easy to implement. As there are no
 
 `!base_vector[j]` <- the bit on site j is flipped
 
-Then the method `setHamiltonianElem(k, value, base_vector)` is called, where the index `idx` of the changed `base_vector` is simply found using `idx=binary_to_int(base_vector)` on the new state and the matrix element is written as:
+Then the method `setHamiltonianElem(k, value, base_vector)` is called, where the index `idx` of the changed `base_vector` is simply found using `idx=binary_to_int(base_vector)` on the new state and the matrix element is written as (no need for periodicity, finding SRS, etc.):
 
-`H(idx, k) += value`
+`H(idx, k) += value;`
 
 Now the model is ready to be diagonalized!
 
