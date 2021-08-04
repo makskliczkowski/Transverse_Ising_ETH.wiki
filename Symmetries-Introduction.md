@@ -25,4 +25,10 @@ Lastly we generate the hamiltonian matrix
 
 described here: [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
 
+### [![f104] Model with symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries)
+### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Hilbert space with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hilbert-space-with-Symmetries)
 
+[f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
+[f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
+[f103]: http://chart.apis.google.com/chart?cht=tx&chl=\Longrightarrow
+[f104]: http://chart.apis.google.com/chart?cht=tx&chl=\uparrow
