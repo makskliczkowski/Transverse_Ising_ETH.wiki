@@ -11,7 +11,7 @@ The disorder should ultimately be small enough not to perturbate the system stro
 One can easily check, that such a Hamiltonian does not conserve any symmetry, especially point symmetries. Such computations require tremendous amounts of RAM usage, but up to L=18 sites can be studied on clusters.
 
 
-### [Model with symmetries ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki)
+### [Model with symmetries ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [ ![f102] Results](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Results)
 ### [![f103] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disorder-Introduction)
 ### [![f103] Hamiltonian with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-disorder)
 
