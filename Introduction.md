@@ -19,5 +19,6 @@ The **generate_mapping()** method splits the original Hilbert space onto threads
 After the mapping is generated the neighbors are set for each site in the model (not necessary in 1D, however, useful for generalization to higher dimensions) by _set_neighbors()_. Then, the method _hamiltonian()_ (as the name suggests) builds the hamiltonian matrix for the model. In the case of disorder it is straightforward, while for symmetries it is way more difficult. Within the _hamiltonian()_ a function _setHamiltonianElem(...)_ is called to set the off-diagonal elements, which are harder to find: it finds the representative state of super-equivalent group.
 
 
-[home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) U+000B [next](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
+### [> next](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
