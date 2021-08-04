@@ -24,3 +24,5 @@ Lastly we generate the hamiltonian matrix
 `hamiltionian()`
 
 described here: [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
+
+
