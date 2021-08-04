@@ -6,7 +6,15 @@ In other words some basis state is written as:
 
 ![f5]
 
+This representation allows us to organize the Hilbert space, where the k-th state is the number k written in binary code of length L (the length of the 1D chain in the model: important as for instance for L=8 the number 3 is written as 0000011). To jump between binary and decimal format the functions 
 
+`int_to_binary(u64 idx, std::vector<bool>& vec)`
+
+and 
+
+`binary_to_int(vector<bool>& vec)`
+
+are used. The former one takes the index `idx` in the Hilbert space and writes in the vector `vec` its binary representation on L bits (the number L is globally defined for the class instance). The latter is then simply taking a binary vector `vec` and returns its decimal form.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\left|\uparrow\right\rangle
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\left|\downarrow\right\rangle
