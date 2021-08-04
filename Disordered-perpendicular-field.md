@@ -4,3 +4,15 @@ In order to be sure to check whether the system has the ETH properties it is cru
 _dh = U(0,1)*disorder_strength_.
 
 The disorded should ultimately be small enough not to perturbate the system strongly.  
+
+
+The Hamiltonian of the system is then:
+
+![f1]
+
+
+
+
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J_\ell\sigma^z_\ell\sigma^z_{\ell%2B1}%2Bg\sigma^x_\ell%2B(h%2B{\delta}h_\ell)\sigma^z_\ell\right)
