@@ -1,5 +1,6 @@
 # The idea of introducing a disorder
 In order to be sure to check whether the system has the ETH properties it is crucial to get rid of the eigen degenerations. One way to do this is to include all of the possible symmetries and calculate the quantities only in one of the symmetry sectors as described before. Alternatively, one could potentially introduce a real-space lattice site dependent disorder, which in this model is done via setting up the initial perpendicular magnetic field _h_ and via the disorder_strength parameter control the randomness given at each site from the uniform distribution,
+
 _dh = U(0,1)*disorder_strength_.
 
 The disorded should ultimately be small enough not to perturbate the system strongly.  
