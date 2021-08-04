@@ -12,12 +12,18 @@ The last one is broken at the presence of a uniform perpendicular magnetic field
 
 The most intriguing question is how to include such non-trivial symmetries. The answer may or may not be as straightforward as you may think:
 
-Let's start from a given basis state (from the original basis) ![f2], where ![f6] is the spin on the ith site (either up or down). Then the algorithm checks each translation of this state: ![f7] and writes in the reduced basis the representative state (typically the one with the lowest index in the original basis) of this translation generated equivalent class. For the other symmetries a similar operation is performed, but the translations of the states ![f4] are considered and the overall lowest index is kept in the reduced basis (the super representative state)
+Let's start from a given basis state (from the original basis) ![f2], where ![f3] is the spin on the ith site (either up or down). Then the algorithm checks each translation of this state: 
+
+![f4]
+
+and writes in the reduced basis the representative state (typically the one with the lowest index in the original basis) of this translation generated equivalent class. For the other symmetries a similar operation is performed, but the translations of the states 
+
+![f5]
+
+are considered and the overall lowest index is kept in the reduced basis (the super representative state).
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J\sigma^z_j\sigma^z_{j%2B1}%2Bg\sigma^x_j%2Bh\sigma^z_j\right)
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\left|n\right\rangle=\left|b_1,b_2,...,b_L\right\rangle
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=R\left|n\right\rangle, X\left|n\right\rangle,RX\left|n\right\rangle
-[f6]: http://chart.apis.google.com/chart?cht=tx&chl=b_i
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\left|b_2,b_3,...,b_L, b_1\right\rangle,\left|b_3,b_4,...,b_L, b_1, b_2\right\rangle,..
-[f8]: http://chart.apis.google.com/chart?cht=tx&chl=
-[f9]: http://chart.apis.google.com/chart?cht=tx&chl=
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=b_i
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=R\left|n\right\rangle,X\left|n\right\rangle,RX\left|n\right\rangle
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=\left|b_2,b_3,...,b_L,b_1\right\rangle,\left|b_3,b_4,...,b_L,b_1,b_2\right\rangle,..
