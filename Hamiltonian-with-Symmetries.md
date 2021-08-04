@@ -25,9 +25,9 @@ Before setting the matrix element, we firstly need to change the `value` by the 
 
 Lastly, the matrix element is set as:
 
-`H(idx, k) += value`
+`H(idx, k) += value;`
 
- 
+ Now the model is ready to be diagonalized!
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^z_\ell
