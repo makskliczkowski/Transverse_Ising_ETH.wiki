@@ -21,4 +21,5 @@ After the mapping is generated the neighbors are set for each site in the model 
 
 ### [home](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
 ### [> next](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [subsection: List of model variables](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Main-elements-of-the-code)
 
