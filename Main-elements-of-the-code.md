@@ -1,5 +1,6 @@
-# Class `IsingModel` - pure virtual general class
 ## Model-based parameters
+General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` inherits from `IsingModel` class):
+
 `int L` system size (number of sites in the chain)
 
 `vector<double> J` vector of exchange integral on each site (mostly set to constant value J=1)
@@ -7,6 +8,22 @@
 `double g` transverse-field strength
 
 `double h` uniform perpendicular magnetic field (the disorder is fluctuating around this value)
+
+`bool use_mapping` boolean value to determine if use the mapping to reduced basis (with disorder it always is set to false)
+
+`std::vector<u64> mapping;` mapping from reduced to original basis
+
+`std::vector<int> periodicity;` periodicity of basis states in equivalent classes
+
+
+### Only usable in `IsingModel_disorder` class:
+
+`extern double disorder_strength` strength of the disorder (set value in main.cpp)
+
+`vec dh` vector containing disorder at each site: 
+
+`dh(j) = disorder_strength * uniform_distribution<real>(-1,1)`
+
 
 ## Main fields used in the code
 `mat H` Hamiltonian matrix
@@ -20,16 +37,3 @@
 `std::vector<int> nearest_neighbors` vector of nearest neighbors (at the index j is the neighbor of the j-th site)
 
 `std::mutex my_mute_button` mutex defined to control data races in multithreaded environment
-
-## Additional methods
-`u64 get_hilbert_size();`,
-`mat get_hamiltonian();`,
-`vec get_eigenvalues();`,
-`mat get_eigenvectors();` - getters of private fields in the class
-
-`virtual void hamiltonian() = 0;`,
-`virtual void setHamiltonianElem(...) = 0;` - pure virtual methods overwritten in both model with symmetries and disorder
-
-`void set_neighbours();` fills the `std::vector<int> nearest_neighbors`
-
-`void diagonalization();` diagonalizes the Hamiltonian (fills the `eigenvalues` and `eigenvectors` fields) 
