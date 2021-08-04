@@ -1,4 +1,9 @@
-Building the Hamiltonian with disorder is very similar to the case with symmetries presented [here](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries), especially for the diagonal elements. The only change for diagonal elements is the substitution of ![f1] (uniform magnetic field is substituted with random disorder, fluctuating around h).
+Building the Hamiltonian with disorder is very similar to the case with symmetries presented [here](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries), especially for the diagonal elements. The only change for diagonal elements is the substitution of ![f1] (uniform magnetic field is substituted with random disorder, fluctuating around h). The strength of disorder, denoted as `disorder_strength`, is set in the main.cpp file (for now), while before creating the hamiltonian, the method `hamiltonian()` generates a random vector of length `L` and amplitude `disorder_strength` using:
+
+`dh = disorder_strength * create_random_vec(L);`
+
+because the method `create_random_vec(u64 N);` creates a random vector of custom length `N` using the uniform distribution between (-1,1), namely:
+`uniform_distribution<double>(-1.0,1.0)`.
 
 Contrarily the off-diagonal elements are very easy to implement. As there are no symmetry sectors, no mapping is needed and the original Hilbert space used. Thus after applying the ![f2] operator on the  k-th `base_vector` (found using `int_to_binary(k, base_vector);`), or in other words flipping the bit at site j:
 
