@@ -17,20 +17,3 @@ After the mapping is generated the neighbors are set for each site in the model 
 
 
 
-# Including symmetries
-The Hamiltonian:
-
-![f1]
-
-The included symmetries are:
-* translation symmetry (the k=0 sector is chosen)
-* reflection symmetry (even parity block)
-* spin-flip symmetry 
-
-The last one is broken at the presence of a uniform perpendicular magnetic field, while all of them are broken by disorder.
-
-
-The most intriguing question is how to include such non-trivial symmetries. The answer may or may not be as straightforward as you may think:
-Firstly, the _mapping_kernel(...)_ contains the decision to include states in the reduced basis. Regarding the translation symmetry the algorithm consists of a simple loop other each translation of a given basis state and choosing the one with the lowest index in the original Hilbert space. In order to join the other symmetries one starts from a basis state |s> and acts on it with the reflection (R) and spin-flip (X) symmetry producing the states: R|s>, X|s> and RX|s>. Then in a similar fashion the algorithm iterates over each translation of the produced states and the |s> state, while keeping the minimal index among the four classes of states.
-
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J\sigma^z_j\sigma^z_{j%2B1}%2Bg\sigma^x_j%2Bh\sigma^z_j\right)
