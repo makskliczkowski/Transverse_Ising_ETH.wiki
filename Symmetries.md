@@ -31,7 +31,7 @@ are considered and the overall lowest index is kept in the reduced basis (the su
 [f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
 [f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
 [f103]: http://chart.apis.google.com/chart?cht=tx&chl=\Longrightarrow
-[f104]: http://chart.apis.google.com/chart?cht=tx&chl=\Lleftarrow
+[f104]: http://chart.apis.google.com/chart?cht=tx&chl=\uparrow
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J_\ell\sigma^z_\ell\sigma^z_{\ell%2B1}%2Bg\sigma^x_\ell%2Bh\sigma^z_\ell\right)
