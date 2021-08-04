@@ -18,7 +18,7 @@ are used. The former one takes the index `idx` in the Hilbert space and writes i
 
 
 ### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) 
-### [Introduction : previous <](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction) [> next : Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [Introduction : previous <](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction) [> next : Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries)
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\left|\uparrow\right\rangle
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\left|\downarrow\right\rangle
