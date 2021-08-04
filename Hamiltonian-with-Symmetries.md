@@ -17,7 +17,17 @@ The off-diagonals are tricky as the momentum states are quite non-trivial to bui
 
 `setHamiltonianElem(u64& k, double value, std::vector<bool>&& temp)`
 
-where `temp` is the new state and `value` is the value of the matrix element (here it is g in the hamiltonian). The algorithm is this methods searches the SRS related to this new state similarly as it was done in the `mapping_kernel(..)` method
+where `temp` is the new state and `value` is the value of the matrix element (here it is g in the hamiltonian). The algorithm is this methods searches the SRS related to this new state similarly as it was done in the `mapping_kernel(..)` method; returning the index `min` of the SRS. Rememeber! This index is in the original basis and we need to find the index in the reduced basis (the index of the element `min` in the `mapping` vector using binary_search). 
+
+Before setting the matrix element, we firstly need to change the `value` by the normalization conditions of the momentum states, which are stored in the `periodicity` vector, thus:
+
+`value = value * sqrt((double)periodicity[k] / (double)periodicity[idx]);`
+
+Lastly, the matrix element is set as:
+
+`H(idx, k) += value`
+
+ 
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^z_\ell
