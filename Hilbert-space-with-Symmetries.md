@@ -24,7 +24,7 @@ method, which returns the index `min` of the representative state from a transla
 
 `find_SEC_representative(std::vector<bool>& base_vector)`:
 
-here we act on the given base_vector with the R, X and RX symmetry, call again the method
+here we act on the given `base_vector` with the R, X and RX symmetry, call again the method
 `find_translation_representative(...)`
  but on each of the produced states and return the 3 minimal indices `{minR, minX, minRX}` to the `mapping_kernel(...)` method. Lastly, the minimal value of the indices `{min, minR, minX, minRX}` is written in the mapping if the current loop iterator is equal to this index (if this index is lower than the loop iterator then this SRS had to be already written in the basis, as we iterate monotonically over the original basis.
 
