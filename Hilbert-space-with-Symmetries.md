@@ -38,6 +38,9 @@ Before we can start anything with the model we need to find the normalization of
 
 `this->periodicity[k] = period_EC * multiplicity_in_SEC;`
 
+
+
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=i=0
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=i=2^L-1
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\left|0100\right\rangle
