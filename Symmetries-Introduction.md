@@ -22,7 +22,7 @@ and writes in the reduced basis the representative state (typically the one with
 
 are considered and the overall lowest index is kept in the reduced basis (the super representative state).
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J\sigma^z_j\sigma^z_{j%2B1}%2Bg\sigma^x_j%2Bh\sigma^z_j\right)
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J_\ell\sigma^z_\ell\sigma^z_{\ell%2B1}%2Bg\sigma^x_\ell%2Bh\sigma^z_\ell\right)
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\left|n\right\rangle=\left|b_1,b_2,...,b_L\right\rangle
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=b_i
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\left|b_2,b_3,...,b_L,b_1\right\rangle,\left|b_3,b_4,...,b_L,b_1,b_2\right\rangle,..
