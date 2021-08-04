@@ -21,3 +21,6 @@
 > [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disorder-Introduction)
 
 > [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-disorder)
+
+***
+[Results](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Results)
