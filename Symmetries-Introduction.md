@@ -1,1 +1,25 @@
-code intro
+Let us review the basic of the class `IsingModel_sym`:
+
+In the `main.cpp` file an instance is created using uniqe pointers:
+`std::unique_ptr<IsingModel> Model(new IsingModel_sym(L, J, g, h));`
+
+In the constructor the values of the variables are assigned, then we call:
+
+`generate_mapping()`
+
+to create the mapping to the reduced basis. The dimension of the Hilbert space `N` is then the size of the `mapping` vector.
+In the next step we call the 
+
+`check_periodicity()`
+
+method to generate the normalization conditions for each basis state (momentum state). After that we set the neighbors for each site
+
+`set_neighbors()`
+
+where we simply check the boundary conditions, for instance for PBC we write `nearest_neighbor[j=0,..,L-2]=j+1` and `nearest_neighbor[L-1]=0`. For OBC we omit set the neighbor for the last site as -1 to omit correlations between the last and first site.
+
+Lastly we generate the hamiltonian matrix
+
+`hamiltionian()`
+
+described here: 
