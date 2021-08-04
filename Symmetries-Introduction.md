@@ -8,7 +8,7 @@ In the constructor the values of the variables are assigned, then we call:
 
 `generate_mapping()`
 
-to create the mapping to the reduced basis (described here: ). The dimension of the Hilbert space `N` is then the size of the `mapping` vector.
+to create the mapping to the reduced basis (described here: [Build the reduced Hilbert space](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hilbert-space-with-Symmetries)). The dimension of the Hilbert space `N` is then the size of the `mapping` vector.
 In the next step we call the 
 
 `check_periodicity()`
