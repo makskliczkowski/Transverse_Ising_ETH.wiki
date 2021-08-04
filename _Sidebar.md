@@ -13,11 +13,11 @@
 
 > [Build the reduced Hilbert space](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hilbert-space-with-Symmetries)
 
-> [The Hamiltonian]
+> [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
 
 ***
 
 [Model with disorder]
 > [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
 
-> [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+> [The Hamiltonian]
