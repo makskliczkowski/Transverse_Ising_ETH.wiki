@@ -12,7 +12,14 @@ The Hamiltonian of the system is then:
 
 
 
+### [Model with symmetries ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki)
+### [![f103] : Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Introduction)
+### [![f103] : Hamiltonian with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hilbert-space-with-Symmetries)
 
+[f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
+[f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
+[f103]: http://chart.apis.google.com/chart?cht=tx&chl=\Longrightarrow
+[f104]: http://chart.apis.google.com/chart?cht=tx&chl=\uparrow
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=H=\sum_{\ell=0}^{L-1}\left(J_\ell\sigma^z_\ell\sigma^z_{\ell%2B1}%2Bg\sigma^x_\ell%2B(h%2B{\delta}h_\ell)\sigma^z_\ell\right)
