@@ -11,9 +11,9 @@
 
 > [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Introduction)
 
-> [Build the reduced Hilbert space](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+> [Build the reduced Hilbert space](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Hilbert-space)
 
-> [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+> [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries---Hamiltonian)
 
 ***
 
