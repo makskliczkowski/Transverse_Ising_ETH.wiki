@@ -38,13 +38,13 @@ General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` i
 
 `std::mutex my_mute_button` mutex defined to control data races in multithreaded environment
 
-Common abbreviations:
+## Common abbreviations:
 
-' EC - equivalent class - class of the states that are equivalent in the Hilbert space due to symmetry properties (here the translations)
+* EC - equivalent class - class of the states that are equivalent in the Hilbert space due to symmetry properties (here the translations)
 
-' SEC - super equivalent class - again, those are the states that are equivalent, but also take into account the R, X and RX symmetries. 
+* SEC - super equivalent class - again, those are the states that are equivalent, but also take into account the R, X and RX symmetries. 
 
-' SRS - super representative state - the representative (with minimal index in the original binary basis) of a given SEC
+* SRS - super representative state - the representative (with minimal index in the original binary basis) of a given SEC
 
 ### [![f104] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
 ### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
