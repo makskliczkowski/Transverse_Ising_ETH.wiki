@@ -20,7 +20,7 @@ and writes in the reduced basis the representative state (typically the one with
 
 ![f5]
 
-are considered and the overall lowest index is kept in the reduced basis (the super representative state).
+are considered and the overall lowest index is kept in the reduced basis - the super representative state (SRS).
 
 
 ### [Basis creation ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
