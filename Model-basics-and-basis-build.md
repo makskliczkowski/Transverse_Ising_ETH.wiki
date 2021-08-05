@@ -1,4 +1,4 @@
-To write any Hamiltonian on the computer we need to find a representation of basis states. For any spin model it is very easy as we have only two options on each site: an up spin ![f1] and down spin ![f2]. Therefore it is straightforward as binary numbers do the trick: we assign
+To write any Hamiltonian on the computer we need to find a representation of basis states. For any spin model it is very easy as we have only two options on each site: an up spin ![f1] and down spin ![f2]. Therefore it is straightforward as binary numbers do the trick. Namely, we assign
 
 ![f1]=![f3] and ![f2]=![f4]
 
