@@ -10,7 +10,13 @@ and
 
 to the diagonal of the Hamiltonian `H(k,k)`; or in the form of the code:
 
-`H(k, k) += J[j] * (base_vector[j] - 0.5) * (base_vector[nearestneighbor[j]] - 0.5) + h * (base_vector[j] - 0.5);`
+`H(k, k) += J[j] * s_i * s_j + h * s_i;`
+
+with
+
+`s_i = (base_vector[j] == 1) ? 1.0 : -1.0;`
+
+`s_j = (base_vector[nearest_neighbors[j]] == 1) ? 1.0 : -1.0;`
 
 
 The off-diagonals are tricky as the momentum states are quite non-trivial to build. By acting with ![f4] the spin is flipped on site ![f5] (the bit is negated) and a new state is formed, whose index we need to find. Thus, we call the method
@@ -41,7 +47,7 @@ Lastly, the matrix element is set as:
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^z_\ell
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=h\left(b_\ell-\frac{1}{2}\right)
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=J_\ell\left(b_\ell-\frac{1}{2}\right)\left(b_{\ell%2b1}-\frac{1}{2}\right)
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=h{b_\ell}
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=J_\ell{b_\ell}b_{\ell%2b1}
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^x_\ell
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\ell
