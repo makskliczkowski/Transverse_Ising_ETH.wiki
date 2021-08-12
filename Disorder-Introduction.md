@@ -2,7 +2,7 @@ Let's comment on building the `IsingModel_disorder` model (the constructor works
 
 In the `main.cpp` file an instance is created using unique pointers:
 
-`std::unique_ptr<IsingModel> Model(new IsingModel_disorder(L, J, g, h));`
+`std::unique_ptr<IsingModel> Model(new IsingModel_disorder(L, J, g, h, disorder_stregth));`
 
 In the constructor the values of the variables are assigned with the system size as
 
