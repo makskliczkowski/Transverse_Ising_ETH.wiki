@@ -18,7 +18,7 @@ General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` i
 
 ### Only usable in `IsingModel_disorder` class:
 
-`extern double disorder_strength` strength of the disorder (set value in main.cpp)
+`double disorder_strength` strength of the disorder
 
 `vec dh` vector containing disorder at each site: 
 
