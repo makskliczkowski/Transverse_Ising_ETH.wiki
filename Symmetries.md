@@ -20,7 +20,9 @@ and writes in the reduced basis the representative state (typically the one with
 
 ![f5]
 
-are considered and the overall lowest index is kept in the reduced basis - the super representative state (SRS).
+are considered and the overall lowest index is kept in the reduced basis - the super representative state (SRS). From SRS, most matrix elements need the whole symmetry states to be created from:
+
+![f6]
 
 
 ### [Basis creation ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
@@ -39,3 +41,4 @@ are considered and the overall lowest index is kept in the reduced basis - the s
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=b_i
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\left|b_2,b_3,...,b_L,b_1\right\rangle,\left|b_3,b_4,...,b_L,b_1,b_2\right\rangle,..
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=R\left|n\right\rangle,X\left|n\right\rangle,RX\left|n\right\rangle
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=|r\rangle>=\frac{1}{N\sqrt{|g|}}\sum_{l=0}^{L-1}T^l(1+R)(1+X)|\tilde{r}\right\rangle
