@@ -31,7 +31,7 @@ Before setting the matrix element, we firstly need to change the `value` by the 
 
 with
 
-`cpx val = translation_eig * (sector_alfa.normalisation[idx] / normalisation_beta) * double(sgn(sym_eig));
+`cpx val = translation_eig * (sector_alfa.normalisation[idx] / normalisation_beta) * double(sgn(sym_eig));`
 
 It is then crucial to understand why in translation eig the `abs(sym_eig) - 1` is taken in `find_rep_and_sym_eigval(...)`. In order to keep all the possible symmetry generators eigenvalues, we always return the number of rotations + 1 and multiply it by the values (+-1)(+-1) for p and x, which are corresponding to the closest generation path to the already mentioned representative.  
 
