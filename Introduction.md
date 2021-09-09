@@ -46,7 +46,8 @@ The input can be both introduced with [options] described below or with giving t
 * -th number of threads to be used for CPU parallelization : depends on the machine specifics, default(1)
 * -h quit with help
 
-The parser will be later extended to choose the calculated quantities _ad hoc_, while now all of them are calculated due to their marginal abundance.
+The parser will be later extended to choose the calculated quantities _ad hoc_, while now all of them are calculated due to their marginal abundance. See [![f105] User interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
+
 
 ### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 ### [![f103] List of model variables](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Main-elements-of-the-code)
@@ -55,3 +56,4 @@ The parser will be later extended to choose the calculated quantities _ad hoc_, 
 [f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
 [f103]: http://chart.apis.google.com/chart?cht=tx&chl=\Longrightarrow
 [f104]: http://chart.apis.google.com/chart?cht=tx&chl=\uparrow
+[f105]: http://chart.apis.google.com/chart?cht=tx&chl=\cdot
