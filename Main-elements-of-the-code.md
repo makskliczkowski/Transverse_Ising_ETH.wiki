@@ -9,23 +9,37 @@ General in `IsingModel` template class (both `IsingModel_disorder` and `IsingMod
 
 `double h` uniform perpendicular magnetic field (the disorder is fluctuating around this value)
 
-'int _BC' boundary conditions for the model (see [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
+'int _BC' boundary conditions for the model (see [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction))
 
-`bool use_mapping` boolean value to determine if use the mapping to reduced basis (with disorder it always is set to false)
+`vector<u64> mapping;` mapping from reduced to original basis
 
-`std::vector<u64> mapping;` mapping from reduced to original basis
+`vector<cpx> normalisation connected to the representative states
 
-`std::vector<int> periodicity;` periodicity of basis states in equivalent classes
+'vector<int> nearest_neighbors' and 'vector<int> next_nearest_neighbors' vectors of nn and nnn:
+for example:
+nearest_neighbors is vector of nearest neighbors (at the index j is the neighbor of the j-th site)
+
+'string info' info about the current model
+
+`u64 N` dimension of Hilbert space (`typedef uint64_t u64;`)
+
+'u64 E_av_idx' unsigned long long for average energy index
 
 
 ### Only usable in `IsingModel_disorder` class:
 
-`double disorder_strength` strength of the disorder
+`double w, J0, g0` strengths of the disorder for corresponding fields
 
-`vec dh` vector containing disorder at each site: 
+`vec dh, vec dJ, vec dg` vectors containing disorder for each corresponding field at each site from uniform real distribution (-df,df)
 
-`dh(j) = disorder_strength * uniform_distribution<real>(-1,1)`
+### Only usable in `IsingModel_sym` class:
 
+'struct symmetries' is a structure containing ''k_sym'' which is the quasimomentum l*2π/L, p_sym = +-1 is a parity sector 
+eigenvalue, x_sym = +-1 is a spin flip sector eigenvalue
+
+'k_sector' is an information for the later functions to include parity symmetry, which is valid for k_sym = 0 or π
+
+'k_exponents' is a precaluculated exponents vector for performance purpose
 
 ## Main fields used in the code
 `mat H` Hamiltonian matrix
@@ -33,10 +47,6 @@ General in `IsingModel` template class (both `IsingModel_disorder` and `IsingMod
 `vec eigenvalues` vector of eigenenergies of the model
 
 `mat eigenvectors` matrix containing eigenvectors as columns
-
-`u64 N` dimension of Hilbert space (`typedef uint64_t u64;`)
-
-`std::vector<int> nearest_neighbors` vector of nearest neighbors (at the index j is the neighbor of the j-th site)
 
 `std::mutex my_mute_button` mutex defined to control data races in multithreaded environment
 
