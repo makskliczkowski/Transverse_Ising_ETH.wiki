@@ -5,7 +5,7 @@
 
 > [User interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
 
-> [Random number generator](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/random-num)
+> [Random number generator](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Random-number-generator)
 
 [Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
