@@ -41,4 +41,4 @@ are considered and the overall lowest index is kept in the reduced basis - the s
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=b_i
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\left|b_2,b_3,...,b_L,b_1\right\rangle,\left|b_3,b_4,...,b_L,b_1,b_2\right\rangle,..
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=R\left|n\right\rangle,X\left|n\right\rangle,RX\left|n\right\rangle
-[f6]: http://chart.apis.google.com/chart?cht=tx&chl=|r\rangle>=\frac{1}{N\sqrt{|g|}}\sum_{l=0}^{L-1}T^l(1%2bR)(1%2bX)|\tilde{r}\right\rangle
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=|r\rangle=\frac{1}{N\sqrt{|g|}}\sum_{l=0}^{L-1}T^l(1%2bR)(1%2bX)|\tilde{r}\rangle
