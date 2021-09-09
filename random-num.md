@@ -1,0 +1,1 @@
+The random number generator is included in the class `randomGen`, which is then put into the model to maitain the consistent generator, with the Xorshiro256 method based on [Xorshiro](https://prng.di.unimi.it/).
