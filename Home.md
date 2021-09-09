@@ -3,13 +3,14 @@ Here we present a C++ code to work on the transverse-field Ising model with eith
 
 
 
+
 [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
 
 > [List of general variable and methods](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Main-elements-of-the-code)
 
 > [User interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
 
-> [Random number generator](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/random-num)
+> [Random number generator](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Random-number-generator)
 
 [Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
@@ -23,6 +24,7 @@ Here we present a C++ code to work on the transverse-field Ising model with eith
 
 > [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
 
+> [Operators and the matrix elements](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Operators-and-matrix-elements)
 ***
 
 [Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
