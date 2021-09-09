@@ -27,3 +27,10 @@ Here we present a C++ code to work on the transverse-field Ising model with eith
 
 ***
 [Results](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Results)
+> [Size of symmetry sectors](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Sectors)
+
+> [ETH testing](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/ETH)
+
+> [Probability_distributions](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Probability distributions)
+
+> [Matrix elements](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Matrix_elements)
