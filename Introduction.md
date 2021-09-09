@@ -35,7 +35,7 @@ The input can be both introduced with [options] described below or with giving t
 * -b boundary conditions : bigger than 0 (default 0 - PBC)
    * 0 -- PBC
    * 1 -- OBC
-   * 2 -- ABC
+   * 2 -- ABC (to be added in the future)
 
 * -m model to be choosen : (default 0 - without symmetries)
    * 0 -- nonsymmetric model - only here the disorder is working
