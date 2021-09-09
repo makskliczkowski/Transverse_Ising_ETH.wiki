@@ -24,13 +24,13 @@ First we find the index in the mapping of a single basis state (that the `beta` 
 
 `auto get_overlap_sym = [&](const v_1d<bool>& vec_sym, cpx sym_eig)`
 
-which handles the application of an operator on the basis state and potentially changes it returning the value. For a given symmetry it then checks if the state is changed and makes a pair of that state and the symmetry eigenvalue. If it is not the case, it tries to find the representative in the corresponding alfa sector. If the state in that sector doesn't exist, we simply return 0. The existing state adds to the overlap:
+which handles the application of an operator on the basis state and potentially changes it returning the value. For a given symmetry it then checks whether the state is changed and makes a pair of new state index in the computational basis and the symmetry eigenvalue. If it is not the case, it tries to find the representative in the corresponding alfa sector(as only those can overlap, because the basis is orthogonal). If such state in that sector doesn't exist, we simply return 0. The existing state adds to the overlap:
 
 `overlap += sym_eig * conj(val_sym_alfa * alfa(idx_sym)) * beta(k) * val_sym_beta;`
 
-where `sym_eig` is an eigenvalue of the symmetry generator, `val_sym_alfa` is the multiplier which holds for returning to the representative in the alfa sector from the basis state (the normalisation is also included from that sector, and from the beta sector, similarly as in the Hamiltonian elements). Furthermore, we multiply by `beta(k)` and `conj(alfa(idx_sym))` - the index of a representative in the alfa state(if exists) and by `val_sym_beta` which is the value the operator returns acting on a basis state. 
+where `sym_eig` is an eigenvalue of the symmetry generator, `val_sym_alfa` is the multiplier, which holds for returning to the representative in the alfa sector, from the basis state (the normalisation is also included from both alfa sector and from the beta sector - similarly as in the Hamiltonian elements). Furthermore, we multiply by `beta(k)` and `conj(alfa(idx_sym))` - the index of a representative in the alfa state(if it exists) and by `val_sym_beta`, which is the value the operator returns acting on a basis state. 
 
-As we see, the overlap is incremented by all the possible values of the computational basis states that the symmetry generators create in the semi-momentum states - therefore the loop over all symmetry generators. In the former function, the second loop over all reduced basis states from beta sector is used to check the non-zero overlap with the alfa sector basis state.
+As we see, the overlap can be incremented by all of the possible computational basis states, that the symmetry generators create in the semi-momentum states - therefore the loop over all symmetry generators. In the former functions for av_operators, the second loop over all reduced basis states from beta sector is used to check the non-zero overlap with the alfa sector basis state in exactly the manner described above. This way we can include matrix elements of the same sectors and different sectors in the same function. 
 
-From that complexisty we can get any matrix element. 
+From that complexity we can get any operator. 
 
