@@ -31,6 +31,6 @@ Here we present a C++ code to work on the transverse-field Ising model with eith
 
 > [ETH testing](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/ETH)
 
-> [Probability_distributions](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Probability distributions)
+> [Probability distributions](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Probability_distributions)
 
 > [Matrix elements](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Matrix_elements)
