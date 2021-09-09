@@ -9,11 +9,11 @@ In the constructor the values of the variables are assigned, then we call:
 `generate_mapping()`
 
 to create the mapping to the reduced basis (described here: [Build the reduced Hilbert space](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hilbert-space-with-Symmetries)). The dimension of the Hilbert space `N` is then the size of the `mapping` vector.
-In the next step we call the 
+In the same step we call the:
 
-`check_periodicity()`
+`get_symmetry_normalization(base_vector, j)` to save the normalisation for each state, as it is the crutial part of finding any operator matrix elements. 
 
-method to generate the normalization conditions for each basis state (momentum state). After that we set the neighbors for each site
+After that we set the neighbors for each site
 
 `set_neighbors()`
 
