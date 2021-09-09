@@ -9,21 +9,21 @@ General in `IsingModel` template class (both `IsingModel_disorder` and `IsingMod
 
 `double h` uniform perpendicular magnetic field (the disorder is fluctuating around this value)
 
-'int _BC' boundary conditions for the model (see [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction))
+`int _BC` boundary conditions for the model (see [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction))
 
 `vector<u64> mapping;` mapping from reduced to original basis
 
 `vector<cpx> normalisation connected to the representative states
 
-'vector<int> nearest_neighbors' and 'vector<int> next_nearest_neighbors' vectors of nn and nnn:
+`vector<int> nearest_neighbors` and 'vector<int> next_nearest_neighbors' vectors of nn and nnn:
 for example:
 nearest_neighbors is vector of nearest neighbors (at the index j is the neighbor of the j-th site)
 
-'string info' info about the current model
+`string info` info about the current model
 
-`u64 N` dimension of Hilbert space (`typedef uint64_t u64;`)
+`u64 N` dimension of Hilbert space (`typedef uint64_t u64;`) or a mapping size
 
-'u64 E_av_idx' unsigned long long for average energy index
+`u64 E_av_idx` unsigned long long for average energy index
 
 
 ### Only usable in `IsingModel_disorder` class:
@@ -34,12 +34,12 @@ nearest_neighbors is vector of nearest neighbors (at the index j is the neighbor
 
 ### Only usable in `IsingModel_sym` class:
 
-'struct symmetries' is a structure containing ''k_sym'' which is the quasimomentum l*2π/L, p_sym = +-1 is a parity sector 
-eigenvalue, x_sym = +-1 is a spin flip sector eigenvalue
+`struct symmetries` is a structure containing `k_sym` which is the quasimomentum l*2π/L, `p_sym` = +-1 is a parity sector 
+eigenvalue, `x_sym` = +-1 is a spin flip sector eigenvalue
 
-'k_sector' is an information for the later functions to include parity symmetry, which is valid for k_sym = 0 or π
+`k_sector` is an information for the later functions to include parity symmetry, which is valid for k_sym = 0 or π
 
-'k_exponents' is a precaluculated exponents vector for performance purpose
+`k_exponents` is a precaluculated exponents vector for performance purpose
 
 ## Main fields used in the code
 `mat H` Hamiltonian matrix
