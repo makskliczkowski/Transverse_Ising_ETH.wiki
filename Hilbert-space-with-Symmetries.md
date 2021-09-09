@@ -39,9 +39,7 @@ At the and of the `generate_mapping()` method all the `map_threaded[t]` from the
 
 ## Periodicity of basis states
 
-Before we can start anything with the model we need to find the normalization of the momentum states, which are simply the periodicity of the SRS. The method `check_periodicity()` fills the `periodicity` vector with the appropriate values. The algorithm iterates over the reduced Hilbert space and checks the number of different translation of each `base_vector`, denoted as `period`. Then using `find_SEC_representative(base_vector)` we find again the minimal indices and find the number different values among `{min, minR, minX, minRX}`, which is the multiplicity of the SEC (the variable `multiplicity_in_SEC`). Lastly, the normalization is stored in the `periodicity` vector as:
-
-`this->periodicity[k] = period_EC * multiplicity_in_SEC;`
+Before we can start anything with the model we need to find the normalization of the momentum states, which are simply the reproductibility of the SRS. The method `get_symetry_normalization()` fills the `normalization` vector with the appropriate values. The algorithm iterates over the reduced Hilbert space and checks the number of different translation of each `base_vector`, denoted as `period`. 
 
 ### [![f104] Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries)
 ### [Introduction to symmetries ![f101] ](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries-Introduction) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Hamiltonian with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
