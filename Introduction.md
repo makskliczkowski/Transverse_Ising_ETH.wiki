@@ -1,6 +1,6 @@
 # General usage 
 
-The program is layed out as follows: a general virtual class `IsingModel` containing the most generic methods has two derived classes, one with disorder, the other with symmetries denoted respectively as `IsingModel_sym` and `IsingModel_disorder`. In `main.cpp` tests are performed where you can simply change the name of the class (in the unique pointer) to get the same outcome but for the other model.
+The program is layed out as follows: a general virtual template class `IsingModel` containing the most generic methods has two derived classes, one with disorder (which is of real type), the other with symmetries (which for now is a complex type for all symmetry sectors) denoted respectively as `IsingModel_sym` and `IsingModel_disorder`. In `main.cpp` tests are performed via inclusion of the general user_interface and you can simply use the already created functions for this task.
 
 Each model has its own hamiltonian creation, as the basis for the model with symmetries is uterly different.
 
@@ -12,13 +12,14 @@ Usage: name of executable [options] outputDirectory - in the command line or in 
 The input can be both introduced with [options] described below or with giving the input directory(which also is the flag in the options)
 	[options]:
 * -f input file for all of the options : (default none)
+* -mu bucket size for ergodic coefficients (default 5)
 * -J spin exchange coefficient : (default 1)
-   * directory -- (mode 0) -- from file : set coefficients for different lattice sites seperately
-      > file should be prepared giving the system size L in the first line and in the second line the J vector separated by spaces
-   * (is numeric) -- (mode 2) -- constant value
-   * r -- (mode 1) -- random value 
+* -J0 random spin exchange set in uniform distribution [-J0,J0]
 * -h perpendicular (z-) magnetic field constant : (default 0)
-* -g transverse magnetic field (x-) constant : (default 1)
+* -hs perpendicular (z-) magnetic field constant step: (default 0.0)
+* -hn perpendicular (z-) magnetic field constant number: (default 1)
+* -g transverse magnetic field (x-) constant: (default 1)
+
 * -w disorder strength : (default 0 - no disorder introduced)
 * -L chain length : bigger than 0 (default 8)
 * -b boundary conditions : bigger than 0 (default 0 - PBC)
