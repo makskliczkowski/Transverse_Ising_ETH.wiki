@@ -28,3 +28,10 @@
 
 ***
 [Results](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Results)
+> [Size of symmetry sectors](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Sectors)
+
+> [ETH testing](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/ETH)
+
+> [Probability distributions](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Probability_distributions)
+
+> [Matrix elements](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Matrix_elements)
