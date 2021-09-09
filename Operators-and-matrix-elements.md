@@ -12,7 +12,7 @@ which potentially can change the computational basis state it works on, and retu
 
 ### Apply symmetric overlap for a single basis state
 
-With that developed, we can proceed to applying those on the symmetry states. Therefore, the function:
+With that developed, we can proceed to applying the formerly constructed operators on the symmetry sectors states. Therefore, the function:
 
 `friend cpx apply_sym_overlap(const arma::subview_col<cpx>& alfa, const arma::subview_col<cpx>& beta, const v_1d<bool>& base_vec,const IsingModel_sym& sec_alfa, const IsingModel_sym& sec_beta, std::function<std::pair<cpx,v_1d<bool>>(const v_1d<bool>&, std::initializer_list<int>)> op, std::initializer_list<int> sites);` 
 
