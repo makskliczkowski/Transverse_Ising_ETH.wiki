@@ -9,7 +9,7 @@ General in `IsingModel` template class (both `IsingModel_disorder` and `IsingMod
 
 `double h` uniform perpendicular magnetic field (the disorder is fluctuating around this value)
 
-'int _BC' boundary conditions for the model (see the 
+'int _BC' boundary conditions for the model (see [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
 
 `bool use_mapping` boolean value to determine if use the mapping to reduced basis (with disorder it always is set to false)
 
