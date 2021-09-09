@@ -1,13 +1,15 @@
 ## Model-based parameters
-General in `IsingModel` class (both `IsingModel_disorder` and `IsingModel_sym` inherits from `IsingModel` class):
+General in `IsingModel` template class (both `IsingModel_disorder` and `IsingModel_sym` inherits from `IsingModel` class):
 
 `int L` system size (number of sites in the chain)
 
-`vector<double> J` vector of exchange integral on each site (mostly set to constant value J=1)
+`double J` exchange integral constant on each site (mostly set to value J=1)
 
 `double g` transverse-field strength
 
 `double h` uniform perpendicular magnetic field (the disorder is fluctuating around this value)
+
+'int _BC' boundary conditions for the model (see the 
 
 `bool use_mapping` boolean value to determine if use the mapping to reduced basis (with disorder it always is set to false)
 
