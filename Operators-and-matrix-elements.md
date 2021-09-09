@@ -8,7 +8,7 @@ For that matter, we still have to define just one static local operator of form:
 
 `static std::pair<cpx, v_1d<bool>> op(const v_1d<bool>& base_vec, std::initializer_list<int> sites`
 
-which potentially can change the computational basis state it works on, and returns a complex value. 
+which potentially can change the computational basis state it works on, and returns a complex value. The number of operators that act on the computational basis is limitless and one can add them quite recklessly.
 
 ### Apply symmetric overlap for a single basis state
 
