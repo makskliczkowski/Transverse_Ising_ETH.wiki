@@ -8,8 +8,7 @@ The constructor of the Ising model with symmetries calles the method `generate_m
 
 `std::vector<std::thread> threads;`
 
-to separate the mapping over threads (to avoid any data race among threads, the mapping is not shared). Then this procedure assigns tasks onto threads:
-:
+to separate the mapping (with the normalisation) over threads (to avoid any data race among threads, the mapping is not shared). Then this procedure assigns tasks onto threads:
 
 `threads.emplace_back(&IsingModel_sym::mapping_kernel, this, start, stop, ref(map_threaded[t]), t);`
 
@@ -22,15 +21,21 @@ The algorithm iterates overt the original Hilbert space between [start, stop) an
 
 `find_translation_representative(std::vector<bool>& base_vector)`
 
-method, which returns the index `min` of the representative state from a translation group (for instance instead of keeping ![f3] the algorithm chooses the state ![f4] for the reduced basis; i.e. the lowest index from translation). If the current base_vector is the representative state of the translation group and we want to add the remaining symmetries we use the method 
+method, which returns the index `min` of the representative state from a translation group (for instance instead of keeping ![f3] the algorithm chooses the state ![f4] for the reduced basis; i.e. the lowest index from translation). It returns the tuple consisting of the minimal index found and number of translations needed in order to return from the state to the minimal representative. If the current base_vector is the representative state of the translation group and we want to add the remaining symmetries we use the method 
 
 `find_SEC_representative(std::vector<bool>& base_vector)`:
 
 here we act on the given `base_vector` with the R, X and RX symmetry, call again the method
 `find_translation_representative(...)`
- but on each of the produced states and return the 3 minimal indices `{minR, minX, minRX}` to the `mapping_kernel(...)` method. Lastly, the minimal value of the indices `{min, minR, minX, minRX}` is written in the mapping if the current loop iterator is equal to this index (if this index is lower than the loop iterator then this SRS had to be already written in the basis, as we iterate monotonically over the original basis.
+ but on each of the produced states and return the minimum of the 3 minimal indices `{minR, minX, minRX}` to the `mapping_kernel(...)` method. Lastly, the minimal of both minimas is written in the mapping if the current loop iterator is equal to this index (if this index is lower than the loop iterator then this SRS had to be already written in the basis, as we iterate monotonically over the original basis.
 
-At the and of the `generate_mapping()` method all the `map_threaded[t]` from the threads are merged into one 'mapping', which is then used in the program. Additionally some exception are considered to avoid an empty mapping, etc.
+Then if the j'th element is actually the minimum, we look in the function
+
+`get_symmetry_normalization(base_vector,j)`
+
+in order to find the number of symmetry group generators that transform the given representative onto itself. For each of those, we sum over their generators and return its square root. It may happen for a given symmetry sector that a representative norm is equal to zero, hence it disapears immidietly and the reduced basis is shrunk once more. 
+
+At the and of the `generate_mapping()` method all the `map_threaded[t]` from the threads are merged into one 'mapping', which is then used in the program. Same happens with the normalisation. Additionally some exception are considered to avoid an empty mapping, etc.
 
 ## Periodicity of basis states
 
