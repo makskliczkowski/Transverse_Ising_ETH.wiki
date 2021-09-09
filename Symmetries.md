@@ -4,13 +4,13 @@ The transverse field Ising model Hamiltonian is of the form:
 
 Capturing properly its properties in the thermodynamic limit and proving the ETH principle requires advanced computational methods, as large systyem sizes need to be studied. An important point of view is the inclusion of symmetry sector to effectively reduce the size of the hamiltonian matrix. The transverse-field Ising model conserves the symmetries:
 * translation symmetry (the k=0 sector is chosen)
-* reflection symmetry (even parity block)
+* reflection symmetry (even parity block for k=0 or k = π)
 * spin-flip symmetry (only for h=0)
 
 The last one is broken at the presence of a uniform perpendicular magnetic field, while all of them are broken by disorder. They are especially important for studying the ETH as we need to eliminate any kind of degeneracy in the system. To achieve this one could introduce disorder in the system, which will be described in the next section.
 
 
-The most intriguing question is how to include such non-trivial symmetries. The answer may or may not be as straightforward as you may think:
+The most intriguing question is how to include such non-trivial symmetries. The answer may or may not be as straightforward as one may think:
 
 Let's start from a given basis state (from the original basis) ![f2], where ![f3] is the spin on the ith site (either up or down). Then the algorithm checks each translation of this state: 
 
