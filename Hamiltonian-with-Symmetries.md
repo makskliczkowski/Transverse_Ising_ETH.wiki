@@ -19,21 +19,23 @@ with
 `s_j = (base_vector[nearest_neighbors[j]] == 1) ? 1.0 : -1.0;`
 
 
-The off-diagonals are tricky as the momentum states are quite non-trivial to build. By acting with ![f4] the spin is flipped on site ![f5] (the bit is negated) and a new state is formed, whose index we need to find. Thus, we call the method
+The off-diagonals are tricky as the momentum states are quite non-trivial to build. By acting with ![f4] the spin is flipped on site ![f5] (the bit is negated) and a new state is formed, whose index we need to find. Those kind of local operators are the ones that can potentially break the symmetry sector we are in. Thus, we call the method
 
-`setHamiltonianElem(u64& k, double value, std::vector<bool>&& temp)`
+`setHamiltonianElem(u64 k, double value, std::vector<bool>& temp)`
 
-where `temp` is the new state and `value` is the value of the matrix element (here it is g in the hamiltonian). The algorithm is this methods searches the SRS related to this new state similarly as it was done in the `mapping_kernel(..)` method; returning the index `min` of the SRS. Rememeber! This index is in the original basis and we need to find the index in the reduced basis (the index of the element `min` in the `mapping` vector using binary_search). 
+where `temp` is the new state and `value` is the value of the matrix element (here it is g in the hamiltonian). The algorithm searches the SRS related to this new state similarly as it was done in the `mapping_kernel(..)` method, returning the index `min` of the SRS in `find_rep_and_sym_eigval()` (which is a more general function and providing the eigenvalue of returning to the representative from a given state. Rememeber! This index is in the original basis and we need to find the index in the reduced basis (the index of the element `min` in the `mapping` vector using binary_search). 
 
-Before setting the matrix element, we firstly need to change the `value` by the normalization conditions of the momentum states, which are stored in the `periodicity` vector, thus:
+Before setting the matrix element, we firstly need to change the `value` by the normalization conditions of the momentum states, which are stored in the `normalization` vector, thus:
 
-`value = value * sqrt((double)periodicity[k] / (double)periodicity[idx]);`
+`H(idx, k) += value * sym_eig;`
 
-Lastly, the matrix element is set as:
+with
 
-`H(idx, k) += value;`
+`cpx val = translation_eig * (sector_alfa.normalisation[idx] / normalisation_beta) * double(sgn(sym_eig));
 
- Now the model is ready to be diagonalized!
+It is then crucial to understand why in translation eig the `abs(sym_eig) - 1` is taken in `find_rep_and_sym_eigval(...)`. In order to keep all the possible symmetry generators eigenvalues, we always return the number of rotations + 1 and multiply it by the values (+-1)(+-1) for p and x, which are corresponding to the closest generation path to the already mentioned representative.  
+
+Voila! Now the model is ready to be diagonalized!
 
 
 ### [![f104] Model with Symmetries](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Symmetries)
