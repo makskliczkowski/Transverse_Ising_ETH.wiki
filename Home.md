@@ -2,9 +2,14 @@ Welcome to the Transverse_Ising_ETH wiki!
 Here we present a C++ code to work on the transverse-field Ising model with either disorder or symmetry sectors to exclude any degeneracy. The idea is to prove the ETH in Ising-like systems.  
 
 
+
 [Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
 
 > [List of general variable and methods](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Main-elements-of-the-code)
+
+> [User interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
+
+> [Random number generator](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/random-num)
 
 [Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
