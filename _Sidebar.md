@@ -3,6 +3,8 @@
 
 > [List of general variable and methods](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Main-elements-of-the-code)
 
+> [User interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
+
 [Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
 
 ***
