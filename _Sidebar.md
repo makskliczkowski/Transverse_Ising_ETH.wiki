@@ -19,6 +19,7 @@
 
 > [The Hamiltonian](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Hamiltonian-with-Symmetries)
 
+> [Operators and the matrix elements](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Operators-and-matrix-elements)
 ***
 
 [Model with disorder](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Disordered-perpendicular-field)
