@@ -1,4 +1,4 @@
-For the physical quantities to be measured it is crucial to define operators that are able to achieve the goal. It is then really tricky part to consider the biggest generalization for that sake. Here, at this time, we have developed 3 types of operators we can generally include into the symmetric Hamiltonian. Those have the syntax of such:
+For the physical quantities to be measured it is crucial to define operators that are able to achieve the goal. It is then a really tricky part to consider the biggest generalization for that sake. Here, at this time, we have developed 3 types of operators we can generally include into the symmetric Hamiltonian. Those have the syntax of such:
 
 * `friend cpx av_operator(u64 alfa, u64 beta, const IsingModel_sym& sec_alfa, const IsingModel_sym& sec_beta,std::function<std::pair<cpx,v_1d<bool>>(const v_1d<bool>&, std::initializer_list<int>)> op, std::initializer_list<int> sites);` - which calculates the single operators multiplication, on the sites given in an initializer list
 * `friend cpx av_operator(u64 alfa, u64 beta, const IsingModel_sym& sec_alfa, const IsingModel_sym& sec_beta, std::function<std::pair<cpx,v_1d<bool>>(const v_1d<bool>&, std::initializer_list<int>)> op);` - which in principle does the same, but calulates the extensive form for single site operators (a sum over each site).
@@ -16,7 +16,7 @@ With that developed, we can proceed to applying the formerly constructed operato
 
 `friend cpx apply_sym_overlap(const arma::subview_col<cpx>& alfa, const arma::subview_col<cpx>& beta, const v_1d<bool>& base_vec,const IsingModel_sym& sec_alfa, const IsingModel_sym& sec_beta, std::function<std::pair<cpx,v_1d<bool>>(const v_1d<bool>&, std::initializer_list<int>)> op, std::initializer_list<int> sites);` 
 
-exists in the first place. It can connect different symmetry sectors by giving the reference to site_alfa and site_beta in order to know, which normalisation points and which state values we need to add to the summation. Next we describe how to calculate the single term to sum in the matrix element for two eigenstates. 
+exists in the first place. It can connect different symmetry sectors by giving the reference to sec_alfa and sec_beta in order to know, which normalisation points and which state values we need to add to the summation. Next we describe how to calculate the single term to sum in the matrix element for two eigenstates. 
 
 #### The methodology of matrix elements
 
