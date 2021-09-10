@@ -23,7 +23,7 @@ The interface also creates the sweep in parameters for symmetries in h and g in 
 For the future result purposes we are also concentrating on matrix elements statistics for symmetry breaking operators and nonbreaking ones in `void matrix_elements_stat_sym(...)` for creating matrix elements distribution and `void perturbative_stat_sym(...)` to create the distributions after including a small perturbation in the model. 
 
 ### [![f104] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f103] Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
-### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] User Interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
+### [![f101] Model basics](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Main-elements-of-the-code)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] User Interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
 
 
 [f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
