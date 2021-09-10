@@ -58,8 +58,9 @@ eigenvalue, `x_sym` = +-1 is a spin flip sector eigenvalue
 
 * SRS - super representative state - the representative (with minimal index in the original binary basis) of a given SEC
 
-### [![f104] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)
-### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [![f104] Introduction](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Introduction)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f103] Basis creation](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/Model-basics-and-basis-build)
+### [HOME](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] User Interface](https://github.com/makskliczkowski/Transverse_Ising_ETH/wiki/User-interface)
+
 
 [f101]: http://chart.apis.google.com/chart?cht=tx&chl=\leftarrow
 [f102]: http://chart.apis.google.com/chart?cht=tx&chl=\rightarrow
