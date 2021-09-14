@@ -22,7 +22,7 @@ exists in the first place. It can connect different symmetry sectors by giving t
 
 First we find the index in the mapping of a single basis state (that the `beta` consists of) `k`. We then create a lambda function:
 
-`auto get_overlap_sym = [&](const v_1d<bool>& vec_sym, cpx sym_eig)`
+`auto get_overlap_sym = [&](u64 vec_sym, cpx sym_eig)`
 
 which handles the application of an operator on the basis state and potentially changes it returning the value. For a given symmetry it then checks whether the state is changed and makes a pair of new state index in the computational basis and the symmetry eigenvalue. If it is not the case, it tries to find the representative in the corresponding alfa sector(as only those can overlap, because the basis is orthogonal). If such state in that sector doesn't exist, we simply return 0. The existing state adds to the overlap:
 
