@@ -6,7 +6,7 @@ The first aim of this study was to test ETH properties of the transverse field q
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sigma^x_0
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\left(J=1,J_0=0.2;g=1,g_0=0;h=0,w=1\right)
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\left(k=\frac{2\pi}{L},p=+1,x=+1\right)
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\left(J=1,g=0.809,h=0.997\right)
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\left(J=1,,J_0=0.2||g=1,,g_0=0||h=0,,w=1\right)
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\left(k=2{\pi}/L||p=+1||x=+1\right)
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\left(J=1||g=0.809||h=0.997\right)
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=k=\pi
