@@ -1,0 +1,1 @@
+The first aim of this study was to test ETH properties of the transverse field quantum Ising model
