@@ -1,7 +1,7 @@
 Developing the numerical code with symmetries allows to study much larger system sizes, up to 22 sites on a computational cluster. Lest us have a look at the sizes of symmetry blocks within the ![f1] symmetry and ![f2] symmetry (the latter only available at g=0). Other symmetries for this model are parity (with eigenvalue ![f3] and only in the ![f1] and ![f5] sector) and spin-flip (with eigenvalue ![f3] and only possible at ![f4])
 
 |L|p=+1,x=+1|p=+1,x=-1|p=-1,x=+1|p=-1,x=-1|
-|-|-|-|-|-|
+|:-:|:-:|:-:|:-:|:-:|
 |4|2|0|0|0|
 |6|3|0|0|1|
 |8|7|1|0|2|
