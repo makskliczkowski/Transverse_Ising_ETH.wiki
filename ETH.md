@@ -1,1 +1,3 @@
-The first aim of this study was to test ETH properties of the transverse field quantum Ising model
+The first aim of this study was to test ETH properties of the transverse field quantum Ising model. One of the many properties an ETH-obeying system should have is the decrease of quantum fluctuations in the theromdynamic limit. Therefore the diagonal matrix elements for the operator ![f1] have been plotted using the total hamiltonian with disorder with ![f2] on the left, while the ![f3] symmetry sector for ![f4] is plotted on the right panel:
+
+<img src="https://github.com/makskliczkowski/Transverse_Ising_ETH/blob/main/IsignTransverse_ETH/results/charts%20for%20wiki/sigma_x_scaling.png" height="300"><img src="https://github.com/makskliczkowski/Transverse_Ising_ETH/blob/main/IsignTransverse_ETH/results/charts%20for%20wiki/liver_g%3D0.81_h%3D1.png" height="300">
