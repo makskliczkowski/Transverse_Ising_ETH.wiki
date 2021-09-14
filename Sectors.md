@@ -22,4 +22,4 @@ Developing the numerical code with symmetries allows to study much larger system
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=S_z=0
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\pm
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=h=0
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=k=\pi
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=k=\pi
